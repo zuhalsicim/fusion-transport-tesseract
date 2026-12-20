@@ -1,0 +1,9 @@
+name: fusion_transport_tesseract
+version: "1.0.0"
+description: |
+  Conservative 1D spherical radial electron thermal transport solver in float64 JAX
+  with smooth Larsen flux limiting, exact forward/reverse autodiff (JVP/VJP/Jacobian),
+  and inverse pulse-shaping under a fixed driver energy budget.
+
+build_config:
+  target_platform: "native"
