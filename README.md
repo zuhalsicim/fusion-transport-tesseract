@@ -1,3 +1,5 @@
+> **Archived note:** Active development moved into [invaria v1.1.0](https://github.com/zuhalsicim/invaria) (`invaria.adapters.tesseract` and `physics.thermal_conservation`) and [physdeck v1.1.0](https://github.com/zuhalsicim/physdeck) (`#trace=` failure replay inspector).
+
 # fusion-transport-tesseract
 
 Conservative 1D spherical radial electron thermal transport in `float64` JAX, paired with a [Pasteur Labs Tesseract](https://github.com/pasteurlabs/tesseract-core)-compatible differentiable interface and three quantitative verification gates for inverse pulse shaping.
